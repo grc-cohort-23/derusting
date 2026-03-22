@@ -28,4 +28,9 @@ how to Iterate over the keys of the Map, printing each key
 
 How to create a constructor
 
+how to add something to a set
+
+how to pop something from a set
+
+
 - 
