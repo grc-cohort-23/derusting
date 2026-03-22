@@ -1,29 +1,45 @@
-
+import java.util.HashMap;
+import java.util.Map;
 
 public class MapPractice {
   public static void main(String[] args) {
     // Create a HashMap with String keys and Integer values and
     // assign it to a variable of type Map
+    Map<String, Integer> theMap = new HashMap<String, Integer>();
 
     // Put 3 different key/value pairs in the Map
     // (it's OK to do this one-by-one)
+    theMap.put("Fetality", 0);
+    theMap.put("Eleven", 7);
+    theMap.put("xbet", 1);
 
     // Get the value associated with a given key in the Map
+    int values = theMap.get("xbet");
 
     // Find the size (number of key/value pairs) of the Map
+    int sizeOfMap = theMap.size();
 
     // Replace the value associated with a given key (the size of the Map shoukld not change)
+    theMap.put("Eleven", 9);
 
     // Check whether the Map contains a given key
+    theMap.containsKey("xbet");
 
     // Check whether the Map contains a given value
+    theMap.containsValue(1);
 
     // Iterate over the keys of the Map, printing each key
-
+    for(String s : theMap.keySet()){
+      System.out.println(s);
+    }
     // Iterate over the values of the map, printing each value
-
+    for(String s : theMap.keySet()){
+      System.out.println(theMap.get(s));
+    }
     // Iterate over the entries in the map, printing each key and value
-
+for(String s : theMap.keySet()){
+      System.out.println("Key: "+ s + " Value: "+theMap.get(s));
+    }
     /*
      * Usage tip!
      * 
