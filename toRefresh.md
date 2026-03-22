@@ -10,4 +10,12 @@ how to print something out
 
 for each loop
 
+how to create a list
+
+how to add to the list
+
+how to get something from list
+
+how to sort the list using the Collections library
+
 - 
