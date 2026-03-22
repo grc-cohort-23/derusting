@@ -18,4 +18,13 @@ how to get something from list
 
 how to sort the list using the Collections library
 
+how to create a Map in java
+
+how to set values to a map
+
+how to change a value in a map
+
+how to Iterate over the keys of the Map, printing each key
+
+
 - 
