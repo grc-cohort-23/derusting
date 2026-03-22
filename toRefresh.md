@@ -32,5 +32,9 @@ how to add something to a set
 
 how to pop something from a set
 
+how to get a value at a certain index in a string
+
+how to see if a string contains a certain substring
+
 
 - 
