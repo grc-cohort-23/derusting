@@ -1,28 +1,53 @@
-
+import java.util.Map;
+import java.util.HashMap;
 
 public class MapPractice {
   public static void main(String[] args) {
     // Create a HashMap with String keys and Integer values and
     // assign it to a variable of type Map
 
+    Map<String, Integer> map = new HashMap<>();
+
     // Put 3 different key/value pairs in the Map
-    // (it's OK to do this one-by-one)
+    map.put("John", 25);
+    map.put("Bob", 30);
+    map.put("Chris", 35);
+   
+  // (it's OK to do this one-by-one)
 
     // Get the value associated with a given key in the Map
+    System.out.println("Bob's age: " + map.get("Bob"));
 
     // Find the size (number of key/value pairs) of the Map
+    System.out.println("Map size:" + map.size());
 
     // Replace the value associated with a given key (the size of the Map shoukld not change)
+    map.put("John", 26);
+    System.out.println("John's new age:" + map.get("John"));
 
     // Check whether the Map contains a given key
-
+    System.out.println("Contains key 'Chris'? " + map.containsKey("Chris"));
+    
     // Check whether the Map contains a given value
+    System.out.println("Contains value 30? " + map.containsValue(30));
 
     // Iterate over the keys of the Map, printing each key
+   System.out.println("Keys:");
+  for (String key : map.keySet()) {
+    System.out.println(key);
+}
 
     // Iterate over the values of the map, printing each value
+    System.out.println("Values:");
+for (Integer value : map.values()) {
+    System.out.println(value);
+}
 
     // Iterate over the entries in the map, printing each key and value
+  System.out.println("Entries:");
+for (Map.Entry<String, Integer> entry : map.entrySet()) {
+    System.out.println(entry.getKey() + ": " + entry.getValue());
+}
 
     /*
      * Usage tip!
