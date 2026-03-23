@@ -11,3 +11,4 @@ ArrayList delcaratin syntax
 Arraylist changing value syntax
 
 forgot collections.sort, forgot how to include multiple values in a println (not use , but +)
+forgot how to use %, forgot how to use Entry to check for entries on Maps (or wasnt taught, dont recall the Entry variable)
